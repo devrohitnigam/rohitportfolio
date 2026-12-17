@@ -95,12 +95,12 @@ export default function Skills() {
           </div>
 
           <div className="text-center">
-            <h3 className="text-5xl font-bold text-cyan-400">100+</h3>
+            <h3 className="text-5xl font-bold text-cyan-400">150+</h3>
             <p className="text-gray-400 mt-2">Projects Delivered</p>
           </div>
 
           <div className="text-center">
-            <h3 className="text-5xl font-bold text-cyan-400">30+</h3>
+            <h3 className="text-5xl font-bold text-cyan-400">100+</h3>
             <p className="text-gray-400 mt-2">Happy Clients</p>
           </div>
 
