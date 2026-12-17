@@ -3,9 +3,9 @@ import "./Hero.css";
 
 const Hero = () => {
   return (
-    <section className="hero">
-      {/* Background Icons */}
-      <div className="bg-icons">
+    <section className="hero" id="home">
+      {/* Background Icons (decorative) */}
+      <div className="bg-icons" aria-hidden="true">
         <span>&lt;/&gt;</span>
         <span>{`{ }`}</span>
         <span>⚛</span>
@@ -16,22 +16,23 @@ const Hero = () => {
 
       <div className="container pt-30">
         <div className="hero-content">
-
           <p className="hero-subtitle">
-            👋 Hi, I'm <span>Website Developer</span>
+            👋 Hi, I'm <span>Rohit Nigam</span>
           </p>
 
           <h1 className="hero-title">
+            <span className="sr-only">
+              Rohit Nigam, Web Developer for WordPress, Shopify and eCommerce.{" "}
+            </span>
             I Build
             <br />
-
             <span className="typing">
               <Typewriter
                 words={[
                   "WordPress Websites",
-                  "Shopify Stores",
-                  "React Applications",
-                  "Next.js Projects",
+                  "Shopify eCommerce Stores",
+                  "Custom Laravel Websites",
+                  "React & Next.js Apps",
                 ]}
                 loop={0}
                 cursor
@@ -43,24 +44,31 @@ const Hero = () => {
             </span>
           </h1>
 
-          <p className="hero-description">
-            I create fast, responsive, SEO-friendly websites and web
-            applications that help businesses grow online and deliver an
-            exceptional user experience.
+          <p className="hero-role">
+            Web Developer | WordPress, Shopify &amp; eCommerce
           </p>
 
-          <div className="hero-btns justify-center pl-3 pr-3">
-            <button className="primary-btn">
-              <a
-                href="/#journey">
-              Hire Me
-            </a>
-            </button>
-        </div>
+          <p className="hero-description">
+            I have 4+ years of agency experience building fast, responsive,
+            SEO-friendly websites and online stores for business clients.
+            Open to Web Developer roles in Dubai, UAE.
+          </p>
 
+          <div className="hero-btns">
+            <a href="#work" className="primary-btn">
+              View Projects
+            </a>
+            <a
+              href="/Rohit-Nigam-CV.pdf"
+              className="secondary-btn"
+              download="Rohit-Nigam-Web-Developer-CV.pdf"
+            >
+              Download CV
+            </a>
+          </div>
+        </div>
       </div>
-    </div>
-    </section >
+    </section>
   );
 };
 
