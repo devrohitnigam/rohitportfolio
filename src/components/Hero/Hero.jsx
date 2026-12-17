@@ -1,11 +1,10 @@
 import { Typewriter } from "react-simple-typewriter";
-import cvFile from "../assets/Rohit-Nigam-Web-Developer-CV.pdf";
 import "./Hero.css";
 
 const Hero = () => {
   return (
     <section className="hero" id="home">
-      {/* Background Icons (decorative) */}
+      {/* Background Icons */}
       <div className="bg-icons" aria-hidden="true">
         <span>&lt;/&gt;</span>
         <span>{`{ }`}</span>
@@ -23,10 +22,12 @@ const Hero = () => {
 
           <h1 className="hero-title">
             <span className="sr-only">
-              Rohit Nigam, Web Developer for WordPress, Shopify and eCommerce.{" "}
+              Rohit Nigam, Web Developer for WordPress, Shopify and eCommerce.
             </span>
+
             I Build
             <br />
+
             <span className="typing">
               <Typewriter
                 words={[
@@ -46,7 +47,8 @@ const Hero = () => {
           </h1>
 
           <p className="hero-role">
-            Web Developer | WordPress, Shopify & eCommerce Websites | Laravel, React & Next.js | SEO | 4+ Years Experience.
+            Web Developer | WordPress, Shopify & eCommerce Websites |
+            Laravel, React & Next.js | SEO | 4+ Years Experience.
           </p>
 
           <p className="hero-description">
@@ -59,10 +61,11 @@ const Hero = () => {
             <a href="#work" className="primary-btn">
               View Projects
             </a>
-                        <a
-              href={cvFile}
-              className="secondary-btn"
-              download="Rohit-Nigam-Web-Developer-CV.pdf"
+
+            <a
+              href="/Rohit-Nigam-Web-Developer-CV.pdf"
+              className="primary-btn"
+              download
             >
               Download CV
             </a>
