@@ -45,7 +45,7 @@ const Hero = () => {
           </h1>
 
           <p className="hero-role">
-            Web Developer | WordPress, Shopify &amp; eCommerce
+            Web Developer | WordPress, Shopify & eCommerce Websites | Laravel, React & Next.js | SEO | 4+ Years Experience.
           </p>
 
           <p className="hero-description">
@@ -59,7 +59,7 @@ const Hero = () => {
               View Projects
             </a>
             <a
-              href="/Rohit-Nigam-CV.pdf"
+              href="/assets/Rohit-Nigam-Web-Developer-CV.pdf"
               className="secondary-btn"
               download="Rohit-Nigam-Web-Developer-CV.pdf"
             >
