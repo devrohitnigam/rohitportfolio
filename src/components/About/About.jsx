@@ -40,7 +40,7 @@ const About = () => {
 
             <div>
               <h3><strong>Projects</strong></h3>
-              <p>100+ Completed</p>
+              <p>150+ Completed</p>
             </div>
 
             <div>
