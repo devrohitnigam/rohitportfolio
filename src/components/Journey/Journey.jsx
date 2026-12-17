@@ -24,25 +24,32 @@ const experience = [
 
 const education = [
   {
-    year: "2020 - 2023",
-    title: "Bachelor's Degree",
-    company: "Your University",
+    year: "2023",
+    title: "Bachelor of Science (B.Sc.)",
+    company: "Dr. Bhimrao Ambedkar University, Agra",
     description:
-      "Completed graduation while building strong knowledge in web technologies and programming.",
+      "Completed Bachelor's degree in Science in 2023.",
   },
   {
-    year: "2018 - 2020",
-    title: "Higher Secondary",
-    company: "Your School",
+    year: "2020",
+    title: "Intermediate (Class XII) – Science (PCM)",
+    company: "Balaji Inter College, Agra | U.P. Board",
     description:
-      "Focused on computer science fundamentals and mathematics.",
+      "Completed Intermediate education with Physics, Chemistry, and Mathematics in 2020.",
   },
   {
-    year: "2017 - 2018",
-    title: "Secondary Education",
-    company: "Your School",
+    year: "2018",
+    title: "High School (Class X)",
+    company: "Balaji Inter College, Agra | U.P. Board",
     description:
-      "Completed foundational education with excellent academic performance.",
+      "Completed secondary education under the Uttar Pradesh Board in 2018.",
+  },
+  {
+    year: "2016",
+    title: "ADCA – Diploma in IT & System Management",
+    company: "Lakshmi Group of Education Society, Agra",
+    description:
+      "Completed a diploma in Advanced Diploma in Computer Applications (ADCA), focusing on IT and system management.",
   },
 ];
 
