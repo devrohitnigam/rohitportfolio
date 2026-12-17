@@ -1,4 +1,5 @@
 import { Typewriter } from "react-simple-typewriter";
+import cvFile from "../assets/Rohit-Nigam-Web-Developer-CV.pdf";
 import "./Hero.css";
 
 const Hero = () => {
@@ -58,8 +59,8 @@ const Hero = () => {
             <a href="#work" className="primary-btn">
               View Projects
             </a>
-            <a
-              href="/assets/Rohit-Nigam-Web-Developer-CV.pdf"
+                        <a
+              href={cvFile}
               className="secondary-btn"
               download="Rohit-Nigam-Web-Developer-CV.pdf"
             >
