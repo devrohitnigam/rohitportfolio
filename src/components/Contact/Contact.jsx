@@ -15,8 +15,8 @@ export default function Contact() {
     {
       icon: <FaEnvelope />,
       title: "Email",
-      value: "rohitkumarnigam9568@gmail.com",
-      link: "mailto:rohitkumarnigam9568@gmail.com",
+      value: "officialrohitnigam1@gmail.com",
+      link: "mailto:officialrohitnigam1@gmail.com",
       id: "conemail",
     },
     {
@@ -35,8 +35,8 @@ export default function Contact() {
     {
       icon: <FaGlobe />,
       title: "Website",
-      value: "www.rohitnigam.com",
-      link: "https://www.rohitnigam.com",
+      value: "rohitportfolio-lime-five.vercel.app",
+      link: "https://rohitportfolio-lime-five.vercel.app/",
       id: "conwebsite",
     },
   ];
@@ -148,7 +148,7 @@ export default function Contact() {
           {/* Email */}
           <a
             id="social-email"
-            href="mailto:rohitkumarnigam9568@gmail.com"
+            href="mailto:officialrohitnigam1@gmail.com"
             aria-label="Email"
             className="w-14 h-14 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-cyan-500 hover:text-black transition"
           >
@@ -160,7 +160,7 @@ export default function Contact() {
         {/* Email Me Button */}
         <div className="flex justify-center mt-14">
           <a
-            href="mailto:rohitkumarnigam9568@gmail.com"
+            href="mailto:officialrohitnigam1@gmail.com"
             className="inline-flex items-center gap-3 bg-cyan-500 text-black px-8 py-4 rounded-full font-semibold hover:bg-cyan-400 hover:scale-105 transition duration-300"
           >
             <HiOutlineMail className="text-xl" />
