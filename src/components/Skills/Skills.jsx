@@ -23,7 +23,6 @@ import {
   SiPostman,
   SiGoogleanalytics,
   SiGithubactions,
-  SiMicrosoftexcel,
 } from "react-icons/si";
 
 const skillGroups = [
@@ -59,7 +58,7 @@ const skillGroups = [
       { name: "Technical SEO", icon: <SiGoogleanalytics /> },
       { name: "Git & GitHub", icon: <FaGithub /> },
       { name: "Figma", icon: <FaFigma /> },
-      { name: "Excel", icon: <SiMicrosoftexcel /> },
+      { name: "Excel", icon: <FaFileExcel /> },
     ],
   },
   {
