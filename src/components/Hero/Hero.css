@@ -194,3 +194,32 @@ width:100%;
 }
 
 }
+
+.hero-role {
+  color: #00bcd4; /* use your accent colour */
+  font-weight: 600;
+  margin: 0.75rem 0;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.secondary-btn {
+  border: 2px solid currentColor;
+  background: transparent;
+  color: inherit;
+}
