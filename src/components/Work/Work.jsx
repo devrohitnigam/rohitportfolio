@@ -50,6 +50,15 @@ const projects = [
     url: "https://www.skstechsolution.com/",
     image: null,
   },
+  {
+    name: "LawMate Germany",
+    platform: "OpenCart",
+    description:
+      "German-language eCommerce store for a security equipment distributor, built on a customised OpenCart theme as a freelance project.",
+    tags: ["OpenCart", "Custom Theme", "eCommerce", "Freelance"],
+    url: "https://www.lawmate.com.de/",
+    image: null,
+  },
 ];
 
 function ProjectCard({ project }) {
@@ -120,7 +129,7 @@ export default function Work() {
 
         <p className="text-gray-400 max-w-3xl mx-auto mt-6 leading-8">
           A selection of live websites and eCommerce stores I built for clients,
-          using WordPress, Shopify, Laravel and Next.js.
+          using WordPress, Shopify, OpenCart, Laravel and Next.js.
         </p>
 
         {/* Project Cards */}
