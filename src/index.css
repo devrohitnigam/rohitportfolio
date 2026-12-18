@@ -4,6 +4,10 @@ html {
   scroll-behavior: smooth;
 }
 
+section {
+  scroll-margin-top: 90px;
+}
+
 body {
   @apply bg-slate-950 text-white;
 }
