@@ -100,16 +100,6 @@ export default function Skills() {
             </div>
           ))}
         </div>
-
-        {/* Bottom Stats */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mt-24">
-          {stats.map((stat) => (
-            <div key={stat.label} className="text-center">
-              <p className="text-5xl font-bold text-cyan-400">{stat.value}</p>
-              <p className="text-gray-400 mt-2">{stat.label}</p>
-            </div>
-          ))}
-        </div>
       </div>
     </section>
   );
