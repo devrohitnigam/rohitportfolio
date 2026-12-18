@@ -8,6 +8,7 @@ import {
   FaGithub,
   FaFigma,
   FaLaravel,
+  FaFileExcel,
 } from "react-icons/fa";
 
 import {
