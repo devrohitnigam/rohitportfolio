@@ -3,7 +3,7 @@ import { HiOutlineDownload } from "react-icons/hi";
 import { HiBars3, HiXMark } from "react-icons/hi2";
 
 // Put your ATS CV PDF in the "public" folder with this exact name.
-const CV_URL = "/Rohit-Nigam-CV.pdf";
+const CV_URL = "/Rohit-Nigam-Web-Developer-CV.pdf";
 const CV_FILE_NAME = "Rohit-Nigam-Web-Developer-CV.pdf";
 
 const navLinks = [
